@@ -4,3 +4,6 @@ __pycache__/
 .env
 
 dados/
+
+# Dependências do Node.js
+node_modules/

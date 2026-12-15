@@ -1,0 +1,24 @@
+{
+  "name": "censoescolardataapp",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "api": "json-server --watch db.json --port 3000"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ArturCDA/CensoEscolarDataApp.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/ArturCDA/CensoEscolarDataApp/issues"
+  },
+  "homepage": "https://github.com/ArturCDA/CensoEscolarDataApp#readme",
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
